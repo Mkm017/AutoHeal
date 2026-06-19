@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "autoheal": {
+      "command": "python",
+      "args": [
+        "-m",
+        "mcp.server"
+      ]
+    }
+  }
+}

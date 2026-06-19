@@ -1,0 +1,10 @@
+project:
+  name: sample-project
+
+repository:
+  path: /absolute/path/to/repository
+  default_branch: main
+
+logs:
+  file: /absolute/path/to/application.log
+
